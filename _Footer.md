@@ -1,19 +1,4 @@
-* _**E-commerce**_
-***
-
-
-* Online goods and services
-* Digital distributionE-booksSoftwareStreaming media
-* Retail services
-* BankingDVD-by-mailFlower deliveryFood orderingGroceryPharmacyTravel
-* Marketplace services
-* AdvertisingAuctionsComparison shoppingOnline auction toolsSocial commerceTrading communitiesWallet
-* Mobile commerce
-* PaymentTicketing
-* Customer service
-* Call centreHelp deskLive support software
-* E-procurement
-* Purchase-to-pay
+*** _**E-commerce**
 
 E-commerce (electronic commerce) is the activity of electronically buying or selling of products on online services or over the Internet. Electronic commerce draws on technologies such as mobile commerce, electronic funds transfer, supply chain management, Internet marketing, online transaction processing, electronic data interchange (EDI), inventory management systems, and automated data collection systems. E-commerce is in turn driven by the technological advances of the semiconductor industry, and is the largest sector of the electronics industry.
 
